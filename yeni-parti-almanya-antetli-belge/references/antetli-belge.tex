@@ -1,0 +1,46 @@
+% !TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=25mm,right=25mm,top=53mm,bottom=44mm]{geometry}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+
+\IfFileExists{Aptos.ttf}{%
+  \setmainfont[
+    BoldFont=Aptos-Bold.ttf,
+    ItalicFont=Aptos-Italic.ttf,
+    BoldItalicFont=Aptos-Bold-Italic.ttf
+  ]{Aptos.ttf}%
+}{%
+  \setmainfont{Aptos}%
+}
+\definecolor{belgemetni}{HTML}{393536}
+\AddToHook{shipout/background}{%
+  \put(0,0){%
+    \makebox[\paperwidth][c]{%
+      \raisebox{\dimexpr-.5\paperheight-.5\height\relax}{\includegraphics{antet.pdf}}%
+    }%
+  }%
+}
+
+\newif\ifsayfanumarasi
+% Sayfa numarası istenirse bu satırı \sayfanumarasitrue olarak değiştirin.
+\sayfanumarasifalse
+\fancypagestyle{almanya}{%
+  \fancyhf{}%
+  \fancyfoot[R]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+\setlength{\footskip}{5mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\belgebasligi}[1]{{\Large\bfseries #1\par}}
+
+\begin{document}
+\ifsayfanumarasi\pagestyle{almanya}\else\pagestyle{empty}\fi
+\color{belgemetni}
+\input{icerik.tex}
+\end{document}

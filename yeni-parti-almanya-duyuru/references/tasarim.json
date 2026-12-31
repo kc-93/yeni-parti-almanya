@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "almanya",
+  "title": "YENİ Parti Almanya",
+  "status": "ornek",
+  "caption": "YENİ Parti Almanya kurumsal kimlik örneği.",
+  "pending": [],
+  "brief": {
+    "headline": "Kurumsal kimlik",
+    "theme": "Görsel kimlik",
+    "tone": "Sade"
+  },
+  "concepts": [
+    {
+      "id": "kimlik",
+      "name": "Kurumsal kimlik",
+      "reason": "Logo ile başlığı ayrı alanlarda gösteren iki ölçü, açık ve kırmızı zemin kullanımını örnekler.",
+      "description": "Gönderi ve hikâye için örnek yerleşimler.",
+      "boards": [
+        {
+          "format": "gonderi",
+          "background": "#FFFFFF",
+          "elements": [
+            {
+              "id": "logo",
+              "type": "logo",
+              "x": 746,
+              "y": 94,
+              "w": 246,
+              "h": 246,
+              "surface": "#FFFFFF"
+            },
+            {
+              "id": "etiket",
+              "type": "text",
+              "x": 88,
+              "y": 176,
+              "w": 510,
+              "h": 75,
+              "text": "ALMANYA",
+              "size": 38,
+              "color": "#393536",
+              "weight": 700,
+              "leading": 1.05
+            },
+            {
+              "id": "cizgi",
+              "type": "rect",
+              "x": 88,
+              "y": 252,
+              "w": 120,
+              "h": 9,
+              "fill": "#EC1E27"
+            },
+            {
+              "id": "baslik",
+              "type": "text",
+              "x": 80,
+              "y": 434,
+              "w": 928,
+              "h": 380,
+              "text": "Kurumsal\nkimlik",
+              "size": 158,
+              "color": "#393536",
+              "weight": 800,
+              "leading": 1.05
+            },
+            {
+              "id": "ayrac",
+              "type": "rect",
+              "x": 88,
+              "y": 945,
+              "w": 904,
+              "h": 2,
+              "fill": "#393536"
+            },
+            {
+              "id": "alt",
+              "type": "text",
+              "x": 88,
+              "y": 1015,
+              "w": 914,
+              "h": 82,
+              "text": "Logo, renkler ve yazı tipi",
+              "size": 54,
+              "color": "#393536",
+              "weight": 400,
+              "leading": 1.05
+            }
+          ]
+        },
+        {
+          "format": "hikaye",
+          "background": "#EC1E27",
+          "elements": [
+            {
+              "id": "logo",
+              "type": "logo",
+              "x": 746,
+              "y": 310,
+              "w": 246,
+              "h": 246,
+              "surface": "#EC1E27"
+            },
+            {
+              "id": "etiket",
+              "type": "text",
+              "x": 88,
+              "y": 392,
+              "w": 510,
+              "h": 75,
+              "text": "ALMANYA",
+              "size": 38,
+              "color": "#FFFFFF",
+              "weight": 700,
+              "leading": 1.05
+            },
+            {
+              "id": "cizgi",
+              "type": "rect",
+              "x": 88,
+              "y": 468,
+              "w": 120,
+              "h": 9,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "baslik",
+              "type": "text",
+              "x": 80,
+              "y": 650,
+              "w": 928,
+              "h": 380,
+              "text": "Kurumsal\nkimlik",
+              "size": 158,
+              "color": "#FFFFFF",
+              "weight": 800,
+              "leading": 1.05
+            },
+            {
+              "id": "ayrac",
+              "type": "rect",
+              "x": 88,
+              "y": 1295,
+              "w": 904,
+              "h": 2,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "alt",
+              "type": "text",
+              "x": 88,
+              "y": 1365,
+              "w": 914,
+              "h": 82,
+              "text": "Logo, renkler ve yazı tipi",
+              "size": 54,
+              "color": "#FFFFFF",
+              "weight": 400,
+              "leading": 1.05
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
